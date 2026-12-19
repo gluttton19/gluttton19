@@ -1,16 +1,33 @@
-## Hi there 👋
+<p align="right"><a href="#русский">🇷🇺 Русский</a> | <a href="#english">🇬🇧 English</a></p>
 
-<!--
-**gluttton19/gluttton19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# art.oleinykov
 
-Here are some ideas to get you started:
+## Русский
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Студент Южного федерального университета. Разрабатываю учебные проекты на стыке веб-разработки, информационных систем и автоматизации.
+
+### Избранные проекты
+
+- [SmartRepairSystem](https://github.com/gluttton19/SmartRepairSystem) — веб-приложение для автосервиса на Flask: роли пользователей, заявки, каталог услуг, подбор мастеров и реляционная база данных.
+- [1C-Practice-7](https://github.com/gluttton19/1C-Practice-7) — командная разработка конфигурации 1С:УНФ в рамках учебной практики.
+- [neiroad-bus-stop-detection](https://github.com/gluttton19/neiroad-bus-stop-detection) — учебный проект компьютерного зрения с дообученными весами YOLO11s и метриками сохранённого запуска.
+
+### Технологии
+
+Python · Flask · SQLAlchemy · SQLite · Alembic · 1С:Предприятие · YOLO11s
+
+---
+
+## English
+
+A student at Southern Federal University, building academic projects in web development, information systems, and automation.
+
+### Selected projects
+
+- [SmartRepairSystem](https://github.com/gluttton19/SmartRepairSystem) — a Flask web app for an auto repair shop, with user roles, service requests, a service catalog, mechanic assignment, and a relational database.
+- [1C-Practice-7](https://github.com/gluttton19/1C-Practice-7) — a team project developing a 1C:UNF configuration as part of a university course.
+- [neiroad-bus-stop-detection](https://github.com/gluttton19/neiroad-bus-stop-detection) — an academic computer vision project with fine-tuned YOLO11s weights and metrics from a saved training run.
+
+### Technologies
+
+Python · Flask · SQLAlchemy · SQLite · Alembic · 1C:Enterprise · YOLO11s
